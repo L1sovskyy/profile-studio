@@ -1,19 +1,50 @@
-# Profile Studio
+<p align="center">
+  <img src="logo.svg" width="82" alt="">
+</p>
+<h1 align="center">Profile Studio</h1>
+<p align="center">
+  Примерь аватар и баннер на пяти площадках до публикации.<br>
+  <strong>Discord · Twitch · Steam · Telegram · YouTube</strong>
+</p>
 
-Локальный редактор аватаров и баннеров для Windows. Примерь один комплект оформления в Discord, Twitch, Steam, Telegram и YouTube, переключись между телефоном и компьютером и сохрани результат в PNG, GIF или ZIP.
+<p align="center">
+  <a href="https://github.com/L1sovskyy/profile-studio/releases/latest"><img alt="Последний выпуск" src="https://img.shields.io/github/v/release/L1sovskyy/profile-studio?label=release&amp;color=ab8bf5&amp;labelColor=252334"></a>
+  <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-78bff2?labelColor=252334">
+  <a href="LICENSE"><img alt="Лицензия ISC" src="https://img.shields.io/badge/license-ISC-8edcc2?labelColor=252334"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/L1sovskyy/profile-studio/releases/latest/download/Profile-Studio-0.4.6-windows-x64.exe"><img src="docs/download.svg" width="318" alt="Скачать Profile Studio для Windows x64 (.exe)"></a>
+  <br>
+  <sub>Без установки · Интерфейс на русском · Проекты хранятся на компьютере</sub>
+</p>
+
+<p align="center">
+  <a href="docs/guide.md">Руководство</a> ·
+  <a href="https://github.com/L1sovskyy/profile-studio/releases/latest">Последний выпуск</a> ·
+  <a href="https://github.com/L1sovskyy/profile-studio/issues">Сообщить об ошибке</a>
+</p>
 
 ![Редактор Profile Studio с предпросмотром профиля Discord](docs/editor.png)
 
-## Возможности
+## От аватара до готового комплекта
 
-- Десять макетов профилей, обрезка изображений и палитра HEX.
-- Покадровый редактор GIF с обрезкой по времени, изменением скорости, реверсом и отменой действий.
-- Галерея с поиском, избранным и переносом комплектов через ZIP.
-- Импорт локальных шрифтов и значков.
+1. **Загрузи изображения.** Обрежь аватар и баннер, настрой масштаб и выбери HEX-цвет из палитры изображения.
+2. **Сравни десять макетов.** Переключайся между компьютером и телефоном, чтобы проверить, где обрежется баннер и что закроет аватар.
+3. **Сохрани результат.** Экспортируй изображения в PNG или GIF, а весь комплект — в ZIP для переноса на другой компьютер.
 
-Макеты приблизительные. Счётчики и даты служат для примера. Приложение не входит в аккаунты и не меняет профили на площадках.
+| Галерея дизайнов | Редактор GIF |
+| :--- | :--- |
+| [![Пять комплектов с миниатюрами в галерее](docs/gallery.png)](docs/gallery.png) | [![Лента кадров и настройки времени GIF](docs/motion.png)](docs/motion.png) |
+| Находи варианты по имени или площадке и добавляй лучшие в избранное. | Обрезай анимацию, меняй задержки кадров и скорость, включай реверс или бумеранг. |
 
-[Руководство по редактору](docs/guide.md) · [Сообщить об ошибке](https://github.com/L1sovskyy/profile-studio/issues)
+Можно подключить свои шрифты и значки. Макеты приблизительные, а счётчики и даты приведены для примера. Приложение не входит в аккаунты. Готовые изображения ты загружаешь на площадки самостоятельно.
+
+## Первый запуск
+
+[Скачай .exe для Windows x64](https://github.com/L1sovskyy/profile-studio/releases/latest/download/Profile-Studio-0.4.6-windows-x64.exe) и запусти файл. Для работы нужен [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+
+Сборка 0.4.6 без цифровой подписи. Windows может показать предупреждение. Контрольная сумма SHA-256 указана [на странице версии 0.4.6](https://github.com/L1sovskyy/profile-studio/releases/tag/v0.4.6).
 
 ## Сборка для Windows x64
 
