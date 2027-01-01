@@ -1,0 +1,35 @@
+import {chromium} from 'playwright'
+import JSZip from 'jszip'
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+const browser=await chromium.launch({channel:'msedge',headless:true})
+try{
+const p=await browser.newPage()
+p.setDefaultTimeout(4000)
+p.on('pageerror',console.error)
+await p.goto(new URL('./dist/index.html',import.meta.url).href)
+await p.waitForSelector('#colors button')
+for(const b of await p.locator('nav button').all())await b.click()
+await p.click('#devices button:last-child')
+await p.fill('#name','Тест')
+const gif=Buffer.from('R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==','base64')
+await p.setInputFiles('#file',{name:'test.gif',mimeType:'image/gif',buffer:gif})
+await p.waitForFunction(()=>document.querySelector('.cover img').naturalWidth===1)
+await p.click('#save')
+await p.waitForSelector('output')
+await p.reload()
+await p.click('#library')
+await p.click('.entry button')
+assert.equal(await p.textContent('h2'),'Тест')
+const download=p.waitForEvent('download')
+await p.click('#zip')
+const zip=await JSZip.loadAsync(fs.readFileSync(await (await download).path()))
+assert.deepEqual(await zip.file('originals/banner.gif').async('nodebuffer'),gif)
+const png=await zip.file('banner.png').async('nodebuffer')
+assert.equal(png.readUInt32BE(20),844)
+await p.fill('#name','Another')
+await p.setInputFiles('#archive',{name:'old.zip',mimeType:'application/zip',buffer:fs.readFileSync(await (await download).path())})
+await p.waitForFunction(()=>document.querySelector('h2').textContent==='Тест')
+assert.equal(await p.locator('.cover img').getAttribute('src'),'data:image/gif;base64,'+gif.toString('base64'))
+console.log('ZIP round trip OK')
+}finally{await browser.close()}

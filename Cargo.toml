@@ -1,0 +1,10 @@
+[package]
+name="profile-studio"
+version="0.4.6"
+edition="2021"
+license="ISC"
+[dependencies]
+tao="0.34.8"
+wry="0.53.5"
+[profile.release]
+strip=true

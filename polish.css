@@ -1,0 +1,106 @@
+#viewOptions{display:flex;flex-wrap:wrap;gap:6px 12px;margin:0 0 15px}
+#viewOptions label{display:flex;align-items:center;margin:0;font-size:12px;gap:5px;cursor:pointer}
+#viewOptions input{width:15px;height:15px;margin:0;accent-color:#bd9cff}
+#mock.Discord{font-family:"gg sans","Inter Variable",sans-serif;letter-spacing:-.18px;color:#dbdee1}
+#mock.Discord:not(.phone){background:#131416}
+#mock.Discord:not(.phone) h2{color:#f2f3f5;font-weight:720;letter-spacing:-.35px}
+#mock.Discord:not(.phone) .activity{background:#1e1f22}
+#mock.Discord:not(.phone) .avatar{box-shadow:0 0 0 6px #131416}
+#mock.Discord:not(.phone) .face:after{border-color:#131416}
+#mock.Discord.phone{background:#1b1c20}
+#mock.Discord.phone .actionsBar svg{background:#292a2f;fill:currentColor;stroke-width:1.55}
+#mock.Discord.phone .actionsBar span:nth-child(2) svg{fill:none;stroke-width:2.5}
+#mock.Discord.phone .actionsBar span{color:#d5d6dc;font-size:11px}
+#mock.Discord.phone .actionsBar{margin-bottom:24px}
+#mock.Discord .editSelf,#mock.Discord.owner .write{display:none}
+#mock.Discord.owner .editSelf{display:flex;align-items:center;justify-content:center;gap:6px;height:34px;border:1px solid #ffffff12;background:#232426;border-radius:8px;font-size:13px;font-weight:600}
+#mock .editSelf svg{width:15px;fill:currentColor}
+#mock.Twitch{font-family:"Inter Variable",sans-serif;color:#efeff1}
+#mock.Twitch:not(.phone) .offline>div:first-child{background:#1f1f23}
+#mock.Twitch:not(.phone) .offline strong{font-weight:620;letter-spacing:-.3px}
+#mock.Twitch .tabs{font-weight:570}
+#mock.Twitch .playerbar svg{stroke-width:2.4;width:17px}
+#mock.Twitch .playerbar svg:first-child{fill:white}
+#mock.Twitch.owner .follow{background:#323234;color:#efeff1;font-weight:580;font-size:13px;border-radius:5px}
+#mock.Twitch.owner:not(.phone) .follow{position:absolute;right:26px;top:393px;padding:5px 10px}
+#mock.Twitch.phone .overlay>div{background:#0009;border-radius:22px;padding:6px 11px;font-size:13px}
+#mock.Twitch.phone .overlay svg{padding:5px;stroke-width:2.3}
+#mock.Twitch.phone .actionsBar{background:#0e0e10}
+#mock.Twitch.phone .actionsBar span:nth-child(3) svg{background:#29292f;border-radius:22px;width:62px;height:27px;padding:4px}
+#mock.Twitch.phone .actionsBar span:last-child svg{background:var(--photo) center/cover;color:transparent;border-radius:50%}
+#mock.Steam .rank,#mock.Steam .steamname,#mock.Steam .onlineNow{font-family:"Roboto Variable",Arial,sans-serif;font-weight:320;letter-spacing:-.35px}
+#mock.Steam .steamname h2{font-weight:350}
+#mock.Steam .badge svg{stroke-width:1.6}
+#mock.Steam.phone{font-family:"Roboto Variable",sans-serif}
+#mock.Steam.phone .community,#mock.Steam.phone>.flex{background:#202126}
+#mock.Steam.phone .community{letter-spacing:1.5px;font-weight:420}
+#mock.Steam.phone>.flex svg:not(:last-child){fill:#d7d9de;color:#d7d9de;stroke-width:1.5}
+#mock.Steam.phone>.flex svg:nth-child(2){fill:none}
+#mock.Steam.phone.sampleTheme .steamwrap{background:linear-gradient(#28272ff2,#302b32ed 29%,#1d2024f7 65%)}
+#mock.Steam.phone.sampleTheme .stats>div{background:#121214e8}
+#mock.Steam.phone.sampleTheme .levelbox{background:#1b1419e6}
+#mock.Steam.phone.sampleTheme .add{background:#30394a}
+#mock.Steam.sampleTheme:not(.phone) .steamwrap{background:linear-gradient(140deg,#100714dc,#12080cec 32%,#42162ccf 60%,#170717eb);color:#f6d8ec}
+#mock.Steam.sampleTheme:not(.phone) .avatar{outline:2px solid #b5cdff;box-shadow:0 0 12px 4px #656aff;border-radius:10px}
+#mock.Steam.sampleTheme:not(.phone) :is(.badge,.add,.stats,.showcase>div:first-child){box-shadow:inset 0 0 3px 2px #f884c0,0 0 12px #fa50a799;border-radius:4px;background:#330b2bab}
+#mock.Steam.sampleTheme:not(.phone) .badge{background:linear-gradient(145deg,#26071f,#a74777)}
+#mock.Steam.sampleTheme:not(.phone) .onlineNow{color:#ffdcf2}
+#mock.Telegram:not(.phone){font-family:"Open Sans","Segoe UI",sans-serif;color:#1c1c1c}
+#mock.Telegram:not(.phone) .tgdata:before{content:none}
+#mock.Telegram:not(.phone) .tgdata>svg{position:absolute;left:28px;top:25px;color:#454545}
+#mock.Telegram:not(.phone) .tgdata,#mock.Telegram:not(.phone) .tgfiles{border-color:#f1f1f1}
+#mock.Telegram:not(.phone) svg{stroke-width:1.55}
+#mock.Telegram:not(.phone) .flex svg:first-child{fill:#899197;stroke:none}
+#mock.Telegram:not(.phone) .send{color:#208ac8;font-weight:600}
+#mock.Telegram.phone .tghero h2{font-weight:500;letter-spacing:.1px}
+#mock.Telegram.phone .tghero .flex svg{padding:7px;background:none;border-radius:0}
+#mock.Telegram.phone .tghero .actionsBar span{font-size:13px;padding:6px 0;gap:4px}
+#mock.Telegram.phone .tghero .actionsBar svg{height:23px;width:23px;stroke-width:2.5}
+#mock.Telegram.phone .tghero .actionsBar span:nth-child(2) svg{fill:#fff}
+#mock.Telegram.phone.sampleTheme .tghero{background:linear-gradient(160deg,#94b6ed,#8cb4e5 34%,#6786dd 95%)}
+#mock.Telegram.phone.sampleTheme .tghero .actionsBar span{background:#5270ce;border:0}
+#mock.YouTube{font-family:"Roboto Variable",Arial,sans-serif;color:#f1f1f1}
+#mock.YouTube:not(.phone) .art{aspect-ratio:998/161;border-radius:15px}
+#mock.YouTube:not(.phone) .ytidentity{padding-left:177px;margin-top:18px;min-height:166px;margin-bottom:4px}
+#mock.YouTube:not(.phone) .face{width:161px;top:2px}
+#mock.YouTube:not(.phone) h2{font-size:31px;line-height:37px;font-weight:715;letter-spacing:-.7px}
+#mock.YouTube:not(.phone) .meta{font-size:12px;margin:4px 0 0;line-height:17px}
+#mock.YouTube:not(.phone) .ytidentity p{font-size:13px;margin:9px 0 7px;line-height:18px}
+#mock.YouTube:not(.phone) .links{font-size:12px;line-height:18px;margin:0 0 10px;color:#3ea6ff}
+#mock.YouTube:not(.phone) .ytidentity .flex{gap:8px}
+#mock.YouTube:not(.phone) .sub{padding:0 14px;min-width:132px;height:36px;font-weight:530;font-size:13px;line-height:36px}
+#mock.YouTube.owner .sub{background:#2e2e2e;color:#f1f1f1}
+#mock.YouTube.owner .sub+.sub{min-width:110px}
+#mock.YouTube:not(.phone) .tabs{font-size:14px;gap:28px}
+#mock.YouTube:not(.phone) .tabs span{padding:13px 0 12px}
+#mock.YouTube:not(.phone) .tabs svg{stroke-width:1.35}
+#mock.YouTube:not(.phone) .tabs span:last-child{margin-left:auto}
+#mock.YouTube:not(.phone) .filters{margin:16px 0;gap:12px}
+#mock.YouTube:not(.phone) .filters span{background:#2e2e2e;padding:0 11px;line-height:32px;font-size:12px}
+#mock.YouTube:not(.phone) .filters span:first-child{min-width:58px;background:#f1f1f1}
+#mock.YouTube:not(.phone) .clip{flex-basis:252px}
+#mock.YouTube:not(.phone) .clips{gap:16px}
+#mock.YouTube:not(.phone) .label{font-weight:510;font-size:12px;margin-top:12px}
+#mock.YouTube:not(.phone) .label div{font-size:11px}
+#mock.YouTube.phone .meta,#mock.YouTube.phone p{font-size:12px;line-height:18.85px}
+#mock.YouTube.phone h2{font-size:23px;line-height:29.75px}
+#mock.YouTube.phone .actionsBar svg{stroke-width:1.7}
+#mock.YouTube.phone .actionsBar span:nth-child(1) svg{fill:currentColor}
+#mock.YouTube.phone .actionsBar span:last-child svg{background:var(--photo) center/cover;border-radius:50%;color:transparent}
+#mock.YouTube:not(.phone) .links{margin-bottom:21px}
+#mock.YouTube:not(.phone) .filters span:first-child{padding-inline:9px}
+#mock.YouTube:not(.phone) .ytidentity{margin-bottom:5px}
+#mock.YouTube:not(.phone) .sub{padding-inline:13px}
+#mock.YouTube:not(.phone) .label{display:block;position:relative;padding-right:20px}
+#mock.YouTube:not(.phone) .label:after{content:'⋮';position:absolute;right:2px;top:-5px;font-size:19px}
+#mock.YouTube.phone .links{margin-bottom:9px}
+#mock.YouTube.phone .filters{margin-top:15px}
+#mock.Discord:not(.phone) .summary{min-height:110px}
+#mock.Discord:not(.phone) .activity{min-height:105px}
+#mock.Steam.sampleTheme:not(.phone) .steamwrap{background:linear-gradient(155deg,#12080cf2 0 25%,#42162ccf 56%,#170717eb)}
+#mock.Steam.sampleTheme:not(.phone) .levelbox .badge{background:linear-gradient(145deg,#26071f,#bb5887 75%,#691742)}
+#mock.Steam.sampleTheme:not(.phone) .showcase>div:first-child{background:#330b2b}
+#mock.Steam.phone.sampleTheme .stats>div{background:#121214}
+#mock.Steam.phone.sampleTheme .levelbox{background:#1b1419}
+#mock.Telegram.phone.sampleTheme .tghero{background:linear-gradient(165deg,#97b8eb,#8cb4e5 45%,#6786dd 95%);position:relative;isolation:isolate}
+#mock.Telegram.phone.sampleTheme .tghero:before{content:'';position:absolute;inset:0;pointer-events:none;z-index:-1;opacity:.1;background:center/112px 86px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 112 86' fill='none' stroke='%23275295' stroke-width='2'%3E%3Cpath d='M15 12l5 8 9 2-7 6 1 9-8-4-8 4 2-9-7-6 10-2zM60 59l21-8-6 19-6-6-3 4v-6zM66 62l15-11'/%3E%3C/svg%3E")}

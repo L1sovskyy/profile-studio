@@ -1,0 +1,76 @@
+#mock.Telegram{font:15px/1.4 'Roboto Variable',sans-serif;background:#17212b;border-radius:10px;color:#f5f5f5}
+#mock.Telegram .art{display:none}
+#mock.Telegram>.flex{padding:17px 22px;gap:18px;font-size:17px;font-weight:500}
+#mock.Telegram>.flex:first-of-type{background:#17212b}
+#mock.Telegram>.flex svg{color:#8798a8}
+#mock.Telegram>.flex svg:first-child{margin-left:auto}
+#mock.Telegram .tgname{min-width:0}
+#mock.Telegram h2{font-size:19px;font-weight:500}
+#mock .presence,#mock.Telegram small,#mock .send{color:#6ab2f2}
+#mock .tgdata,#mock .tgfiles,#mock .send{border-top:9px solid #0e1621;padding:8px 24px}
+#mock .tgdata>div{padding:8px 0}
+#mock.Telegram time{display:block;color:#8798a8;font-size:13px;margin-top:3px}
+#mock .notifications,#mock .send{display:flex;align-items:center;gap:18px;padding:16px 24px}
+#mock .notifications span{margin-left:auto;width:34px;background:#5682a3;height:14px;border-radius:12px}
+#mock .notifications span:after{content:'';display:block;margin:-3px 0 0 15px;border-radius:50%;width:20px;height:20px;background:#63b1e6}
+#mock.Telegram .line{font-weight:400}
+#mock.Telegram .line svg,#mock .notifications svg{color:#8395a7}
+#mock.Telegram.phone{background:#101820;border-radius:24px}
+#mock .tghero{padding:16px;text-align:center;background:linear-gradient(170deg,color-mix(in srgb,var(--c) 64%,#122232),color-mix(in srgb,var(--c) 29%,#16212a))}
+#mock .tghero .flex{justify-content:space-between}
+#mock .tghero .flex svg{background:#ffffff20;border-radius:50%;padding:8px;width:36px;height:36px}
+#mock .tghero .face{margin:-15px auto 10px;width:109px}
+#mock .tghero h2{font-size:24px}
+#mock .tghero .presence{color:#ffffffce}
+#mock .tghero .actionsBar{margin-top:16px}
+#mock .tghero .actionsBar span{background:#ffffff1f;border-radius:18px;border:1px solid #ffffff20}
+#mock.Telegram.phone .tgdata{margin:12px;border:0;border-radius:18px;background:#1b2734;padding:6px 16px}
+#mock.Telegram.phone .tgdata>div+div{border-top:1px solid #ffffff18}
+#mock.Telegram.phone .tabs{padding:0 16px;background:#1b2734;justify-content:space-between;gap:4px;color:#a6b0bd;font-size:14px}
+#mock.Telegram.phone .tabs span:first-child{color:#6ab2f2}
+#mock .photos{height:126px;background:var(--image) left center/33% 100% no-repeat,var(--photo) center/33% 100% no-repeat,var(--image) right center/33% 100% no-repeat}
+#mock.YouTube{background:#0f0f0f;color:#f1f1f1;font:14px/1.45 'Roboto Variable',Arial,sans-serif;padding:16px 24px 24px}
+#mock.YouTube .art{position:relative;overflow:hidden;aspect-ratio:2560/423;border-radius:16px}
+#mock.YouTube .cover{position:absolute;width:100%;left:50%;top:50%;transform:translate(-50%,-50%)}
+#mock.YouTube .face{width:160px}
+#mock.YouTube .ytidentity{position:relative;margin:24px 0 18px;min-height:160px;padding-left:184px}
+#mock.YouTube .face{position:absolute;top:0;left:0}
+#mock.YouTube h2{font-size:36px;letter-spacing:-.7px}
+#mock.YouTube .meta{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
+#mock.YouTube small{font-weight:500}
+#mock.YouTube .meta span,#mock.YouTube p{color:#aaa}
+#mock.YouTube .meta span:before{content:'·  '}
+#mock.YouTube p{margin:10px 0}
+#mock .sub{display:block;width:fit-content;background:#f1f1f1;color:#0f0f0f;padding:8px 17px;border-radius:22px;font-weight:500;text-align:center}
+#mock.YouTube .tabs{color:#aaa;font-size:16px;border-bottom:1px solid #ffffff24;font-weight:500}
+#mock.YouTube .tabs span:first-child{color:white}
+#mock .forYou{font-size:20px;font-weight:700;margin:20px 0 14px}
+#mock .tiles{display:flex;gap:14px}
+#mock .tiles>div{flex:1;aspect-ratio:16/9;background:var(--image) center/cover;position:relative;border-radius:12px}
+#mock .tiles>div:nth-child(2){background-image:var(--photo)}
+#mock .tiles>div:last-child{background-position:0 0;background-size:150%}
+#mock .tiles time{position:absolute;bottom:7px;right:7px;background:#000b;padding:2px 5px;border-radius:4px;font-size:12px}
+#mock.YouTube.phone{padding:0 13px;font-size:13px}
+#mock.YouTube.phone>.flex{height:52px;gap:20px}
+#mock.YouTube.phone>.flex svg:first-child{margin-right:auto}
+#mock.YouTube.phone .art{aspect-ratio:1235/338;border-radius:10px}
+#mock.YouTube.phone .cover{width:165.83%}
+#mock.YouTube.phone .ytidentity{margin:15px 0 0;padding:0;min-height:0}
+#mock.YouTube.phone .face{position:relative;width:76px}
+#mock.YouTube.phone h2{font-size:24px;letter-spacing:0}
+#mock.YouTube.phone .meta{display:block}
+#mock.YouTube.phone .meta span:before{content:''}
+#mock.YouTube.phone .sub{width:100%;margin-bottom:4px}
+#mock.YouTube.phone .tabs{gap:20px;font-size:14px}
+#mock.YouTube.phone .tiles>div:not(:first-child){display:none}
+#mock.YouTube.phone .actionsBar{margin-top:10px;border-top:1px solid #ffffff1a;font-size:10px}
+#mock.YouTube.phone .actionsBar span:nth-child(3) svg{width:34px;height:34px;padding:5px;border-radius:50%;background:#ffffff20}
+@media(max-width:1120px){#scale{top:6px;right:4px;font-size:10px;padding:4px}#devices{margin-top:12px}}
+#mock.YouTube small:after{content:none}
+#mock .photos{display:flex;gap:3px;background:none}
+#mock .photos>div{flex:1;background:var(--image) 70% center/cover}
+#mock .photos>div:nth-child(2){background-image:var(--photo)}
+#mock .photos>div:last-child{background-position:left}
+#mock .face .avatar{height:auto}
+#mock svg{box-sizing:border-box}
+#mock.phone .face{flex-shrink:0}

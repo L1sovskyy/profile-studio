@@ -1,0 +1,13 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Profile Studio</title>
+<header><strong><i>◈</i> Profile Studio</strong><button id="library">Галерея</button><button id="save">Сохранить</button><button class="primary" id="zip">Экспорт ZIP ↓</button></header>
+<main><section><nav id="sites"></nav><div class="stage"><div id="devices"><button class="on">Компьютер</button><button>Телефон</button></div>
+<article><div class="viewport"><div class="cover"><img></div></div><div class="body"><div class="avatar"><img></div><div class="info"><h2></h2><small></small><p></p><b></b></div></div></article>
+<button id="preset"></button><footer>Условный макет · Перетаскивай изображение для обрезки</footer></div></section>
+<aside><h3>Оформление</h3><div id="viewOptions"><label><input id="owner" type="checkbox"> Вид владельца</label><label><input id="sampleTheme" type="checkbox"> Тема со снимка</label></div><label>Имя<input id="name" maxlength="40"></label><label>Имя пользователя<input id="username" maxlength="32" placeholder="Автоматически"></label><label>О себе<textarea id="bio" maxlength="160"></textarea></label>
+<div id="parts"><button class="on">Баннер</button><button>Аватар</button></div>
+<label class="upload">＋ Загрузить изображение<input hidden type="file" accept="image/png,image/jpeg,image/gif,image/webp" id="file"></label>
+<div id="controls"></div><button id="reset">Сбросить кадр</button>
+<h4>Цвет профиля</h4><div id="colors"></div><div class="row"><input type="color" id="color"><input id="hex" maxlength="7" aria-label="HEX"></div>
+<details><summary>Размеры экспорта и GIF</summary>PNG, ширина в пикселях. Высота зависит от пропорций макета. GIF в макете анимирован. ZIP содержит исходники, PNG и анимированные GIF.<label>Баннер<input type="number" id="bw" min="64" max="4096"></label><label>Аватар<input type="number" id="aw" min="64" max="4096"></label></details></aside></main>
+<dialog><button id="close">Закрыть</button><h3>Галерея</h3><div id="list"></div></dialog><output hidden></output>
+<script type="module" src="/main.js"></script></html>

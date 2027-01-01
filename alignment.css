@@ -1,0 +1,128 @@
+/* Geometry at the fixed preview widths. Keep longer names and descriptions free to wrap. */
+#mock.Discord:not(.phone) .face{width:85px;margin:-48px 0 13px}
+#mock.Discord:not(.phone) .floatbar{display:none}
+#mock.Discord:not(.phone) .inner{padding-bottom:16px}
+#mock.Discord:not(.phone) .shared{display:none}
+#mock.Discord:not(.phone) .summary{padding:10px 0}
+#mock .activity{background:#ffffff0b;padding:10px;border-radius:9px;margin:6px 0 12px;font-size:12px}
+#mock .activity .flex{margin-top:10px;font-size:14px}
+#mock .activity svg{width:42px;height:42px;color:var(--c)}
+#mock .roles{display:flex;gap:6px;margin-bottom:12px}
+#mock .roles span{border:1px solid #fff2;padding:3px 8px;border-radius:9px;font-size:11px}
+#mock .roles span:before{content:'●';color:var(--c);margin-right:5px}
+#mock.Discord.phone .art{height:127px;overflow:hidden}
+#mock.Discord.phone .cover{top:-5px}
+#mock.Discord.phone .face{width:91px;left:-4px;margin-top:-46px}
+#mock.Discord.phone .actionsBar svg{width:48px;height:48px}
+#mock.Twitch:not(.phone) .art{height:314px}
+#mock.Twitch:not(.phone) .offline{padding:0;top:94px;left:270px;height:201px;justify-content:start;gap:12px}
+#mock.Twitch:not(.phone) .offline>div:first-child{width:216px;height:201px;padding:26px 18px}
+#mock.Twitch:not(.phone) .player{width:357px;height:201px}
+#mock.Twitch:not(.phone) .channel{padding:19px 29px}
+#mock.Twitch:not(.phone) .face{width:42px;margin-left:4px}
+#mock.Twitch:not(.phone) .identity h2{font-size:17px}
+#mock.Twitch:not(.phone) .muted{font-size:11px;margin-top:1px}
+#mock.Twitch:not(.phone) .tabs{font-size:13px;margin-top:12px;gap:18px}
+#mock.Twitch:not(.phone) .tabs span{padding:9px 0}
+#mock.Twitch:not(.phone) .sectionName{margin:10px 0 4px;font-size:14px}
+#mock.Twitch:not(.phone) .clips{gap:7px}
+#mock.Twitch:not(.phone) .clip{flex:0 0 224px}
+#mock.Twitch:not(.phone) .clip:nth-child(4){display:none}
+#mock.Twitch.phone .art{height:90px}
+#mock.Twitch.phone .cover{top:-33px}
+#mock.Twitch.phone .face{width:87px}
+#mock.Twitch.phone .channel>.flex:first-child{gap:8px}
+#mock.Twitch.phone .follow{height:33px}
+#mock.Twitch.phone .follow+svg{display:none}
+#mock.Twitch.phone .followers{margin:17px 0 15px}
+#mock.Steam:not(.phone) .steamwrap{width:100%;padding:40px 31px 24px}
+#mock.Steam:not(.phone) .topsteam{padding-left:15px;gap:42px}
+#mock.Steam:not(.phone) .face{width:186px}
+#mock.Steam:not(.phone) .desc{padding-top:5px}
+#mock.Steam:not(.phone) .levelbox{width:305px}
+#mock.Steam:not(.phone) .badge{height:83px;margin-top:22px}
+#mock.Steam:not(.phone) .levelbox>.flex{justify-content:flex-start}
+#mock.Steam:not(.phone) .columns{gap:18px}
+#mock.Steam:not(.phone) .stats{width:308px;order:2}
+#mock.Steam:not(.phone) .topsteam{margin-bottom:41px}
+#mock.Steam.phone .community{height:65px}
+#mock.Steam.phone .art{top:65px}
+#mock.Steam.phone .steamwrap{padding-top:17px}
+#mock.Steam.phone .topsteam{gap:22px;margin-bottom:20px}
+#mock.Steam.phone .desc{padding-top:5px}
+#mock.Steam.phone .steamwrap>p{min-height:65px}
+#mock.Steam.phone .steamwrap>p:after{content:'Подробнее';display:block;margin-top:15px;color:#fff}
+#mock.Steam.phone .steamwrap>.flex{margin:28px 0 12px}
+#mock.Steam.phone .add{padding:7px 12px}
+#mock.Steam.phone .levelbox{min-height:77px;margin-bottom:12px}
+#mock.Steam.phone .stats{margin-inline:-4px;gap:8px}
+#mock.Steam.phone .stats>div:first-child{min-height:80px;margin-bottom:4px}
+#mock.Steam.phone .stats>div:nth-child(2){min-height:103px}
+#mock.Steam.phone .badges{margin-top:16px}
+#mock.Telegram:not(.phone)>.flex:nth-child(2){padding-block:20px}
+#mock.Telegram:not(.phone)>.flex:nth-child(3){padding-block:16px 21px}
+#mock.Telegram:not(.phone) .face{width:79px}
+#mock.Telegram:not(.phone) .tgdata{padding:12px 20px 10px 86px}
+#mock.Telegram:not(.phone) .tgdata>div{padding-block:12px}
+#mock.Telegram:not(.phone) .tgdata>div+div{border-top:1px solid #ffffff0b}
+#mock.Telegram:not(.phone) .notifications{padding-inline:29px 22px;gap:37px}
+#mock.Telegram:not(.phone) .send{padding:17px 0 22px 86px}
+#mock.Telegram:not(.phone) .tgfiles .line{gap:40px}
+#mock.Telegram.phone .tghero{padding:16px 0 6px}
+#mock.Telegram.phone .tghero .flex{margin:0 14px}
+#mock.Telegram.phone .tghero .face{width:91px}
+#mock.Telegram.phone .tghero .actionsBar{margin:15px 9px 0;gap:8px}
+#mock.Telegram.phone .tghero .actionsBar span{padding:7px 0}
+#mock.YouTube:not(.phone) .ytidentity{padding-left:170px;min-height:133px; margin:24px 0 7px}
+#mock.YouTube:not(.phone) .face{width:133px;top:-11px}
+#mock.YouTube:not(.phone) h2{font-size:32px}
+#mock.YouTube:not(.phone) .sub{padding:6px 12px;font-size:13px}
+#mock.YouTube:not(.phone) .filters{margin:13px 0}
+#mock.YouTube:not(.phone) .filters span{padding-block:4px;font-size:13px}
+#mock.YouTube:not(.phone) .clip{flex:0 0 254px}
+#mock.YouTube.phone{padding-inline:16px}
+#mock.YouTube.phone .face{width:70px}
+#mock.YouTube.phone .ytidentity{margin-top:12px}
+#mock.YouTube.phone .ytidentity .flex{gap:18px}
+#mock.YouTube.phone .sub{height:37px}
+#mock.YouTube.phone .store{margin:10px 0 9px;border-radius:22px;text-align:center;padding:9px;background:#272727;font-weight:500}
+#mock.YouTube.phone .filters span{padding-inline:8px}
+#mock.YouTube.phone .still{width:47.2%}
+#mock.YouTube .links{font-size:13px;font-weight:500;margin:6px 0 10px}
+#mock.YouTube:not(.phone) .links{margin:0 0 8px;color:#63b6ff}
+#mock.YouTube:not(.phone) .ytidentity p{margin:6px 0}
+#mock.YouTube.phone .ytidentity p{margin-bottom:7px}
+#mock.Twitch:not(.phone) .sectionName{margin-top:3px}
+#mock.Steam.phone .steamwrap>p{min-height:84px}
+#mock.Steam.phone .stats{margin-right:-12px}
+#mock.Steam.phone .topsteam{gap:20px}
+#mock.Steam:not(.phone) .columns{margin-right:-11px}
+#mock.Steam:not(.phone) .stats{width:319px}
+#mock.Telegram:not(.phone) .tgdata>div{padding-block:9.5px}
+#mock.Telegram.phone .tghero .face{width:94px}
+#mock.Telegram.phone .tghero h2{margin-top:-3px}
+#mock.YouTube:not(.phone) .ytidentity{padding-left:148px;margin-top:13px;min-height:144px}
+#mock.YouTube:not(.phone) .face{top:11px}
+#mock.YouTube:not(.phone) .filters span:first-child{min-width:94px;text-align:center}
+#mock.YouTube.phone .links{margin:8px 0 12px}
+#mock.YouTube.phone .face{top:-3px}
+#mock.Discord:not(.phone) .summary{min-height:95px}
+#mock.Discord:not(.phone) .summary p:before{content:none}
+#mock.YouTube:not(.phone) .links{margin-bottom:5px}
+#mock.YouTube:not(.phone) .sub{padding:5.5px 8px;font-size:12px}
+#mock.YouTube:not(.phone) .ytidentity{margin-bottom:1px}
+#mock.YouTube.phone .filters{margin-bottom:17px}
+#mock.Steam.phone .columns .stats{width:calc(100% + 8px)}
+#mock.Steam.phone .columns .stats>div:first-child{margin-inline:0}
+#mock.Steam.phone .columns .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+#mock.Steam.phone .columns .stats .badges{gap:6px}
+#mock.Telegram:not(.phone){background:#fff;color:#222;font-family:"Roboto Variable","Segoe UI",sans-serif}
+#mock.Telegram:not(.phone) .tgdata,#mock.Telegram:not(.phone) .tgfiles{border-color:#f0f0f0}
+#mock.Telegram:not(.phone) .tgdata>div+div{border-color:#eee}
+#mock.Telegram:not(.phone) small,#mock.Telegram:not(.phone) .send,#mock.Telegram:not(.phone) .presence{color:#1688ca}
+#mock.Telegram:not(.phone) .line svg,#mock.Telegram:not(.phone) .notifications svg,#mock.Telegram:not(.phone) .flex svg,#mock.Telegram:not(.phone) .tgdata:before{color:#606368}
+#mock.Telegram:not(.phone) .notifications span{background:#45a1dc}
+#mock.Telegram:not(.phone) .notifications span:after{background:white;border:2px solid #45a1dc;box-sizing:border-box}
+#mock.Telegram:not(.phone) .tgfiles .line svg:last-child{display:none}
+#mock.Discord:not(.phone){background:linear-gradient(180deg,color-mix(in srgb,var(--c) 12%,#121315),#131416 55%)}
+#mock.Discord:not(.phone) .activity{background:#202125}

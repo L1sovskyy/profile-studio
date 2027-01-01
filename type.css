@@ -1,0 +1,15 @@
+#mock.Discord:not(.hasBrand){font-family:'Nunito Sans Variable','Inter Variable',sans-serif;font-weight:500;letter-spacing:-.021em}
+#mock.Discord:not(.hasBrand) h2{font-weight:800;letter-spacing:-.019em}
+#mock.Discord:not(.hasBrand) :is(.sheet h5,.editSelf,.line){font-weight:720;letter-spacing:-.025em}
+#mock.Discord:not(.hasBrand) .actionsBar span{font-weight:600;letter-spacing:-.018em}
+#mock.Twitch:not(.hasBrand) :is(h2,.sectionName,.offline strong,.tabs,.about strong){font-family:'Onest Variable','Inter Variable',sans-serif;letter-spacing:-.014em}
+#mock.Twitch:not(.hasBrand) h2{font-weight:740;letter-spacing:-.018em}
+#mock.Twitch:not(.hasBrand) .tabs{font-weight:600}
+#mock.Twitch .actionsBar span:last-child .studioGlyph path{visibility:hidden}
+#mock.Steam .badge .studioGlyph{background:linear-gradient(125deg,#637c8d,#273747 45%,#4c6078);border:2px solid #728090;border-radius:4px;padding:4px;color:#c4d6eb}
+#mock.Steam .badge .studioGlyph path{d:path('M3 6l5-3h2v18H7V7L4 9ZM13 6l5-3h2v18h-3V7l-3 2Z')}
+#mock.Steam.phone .badge .studioGlyph{padding:2px;width:34px;height:34px}
+#mock.Steam .badges .studioGlyph{border-radius:3px;background:linear-gradient(130deg,#58141b,#bb4750 60%,#49111c);box-shadow:inset 0 0 0 1px #ffffff38;color:#ffe9bf}
+#mock.Steam .badges .studioGlyph:nth-child(2){background:linear-gradient(145deg,#7646ac,#11294d);color:#e2c6fc;filter:none}
+#mock.Steam .badges .studioGlyph:nth-child(3){border-radius:50%;background:radial-gradient(#253127 40%,#bc8f44 72%);color:#fdcd65}
+#mock.Steam .awards .studioGlyph{border-radius:6px;box-shadow:inset 0 0 0 2px #ffffff21}

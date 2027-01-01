@@ -1,0 +1,115 @@
+#mockArea{width:100%;overflow:auto;align-self:center;scrollbar-color:#55546b transparent;grid-row:2;grid-column:1;padding-bottom:4px}#scale{position:absolute;right:13px;top:24px;padding:7px 10px;font-size:12px;z-index:1}
+#mock,#mock *:not(svg,svg *){all:revert;box-sizing:border-box}
+#mock{display:block;position:relative;margin:0 auto;overflow:hidden;font:14px/1.4 'Inter Variable',Arial,sans-serif;background:#19191c;color:#f5f5f7;isolation:isolate;text-align:left;overflow-wrap:anywhere}
+#mock.phone{border-radius:26px;box-shadow:inset 0 0 0 1px #ffffff18}
+#mock div{display:block}
+#mock svg{width:20px;height:20px;vertical-align:middle;flex:none;display:inline-block}
+#mock .cover,#mock .avatar{position:relative;overflow:hidden;touch-action:none;cursor:grab;height:auto}
+#mock img{position:absolute;pointer-events:none}
+#mock .face{position:relative;flex:none;width:84px}
+#mock .avatar{width:100%;aspect-ratio:1;border-radius:50%}
+#mock h2,#mock p,#mock small,#mock h5{display:block;color:inherit;margin:0;font:inherit;overflow-wrap:anywhere}
+#mock h2{font-size:22px;font-weight:700;line-height:1.24}
+#mock p{white-space:pre-wrap}
+#mock .flex,#mock .tabs,#mock .actionsBar,#mock .line{display:flex;align-items:center;gap:14px}
+#mock .tabs{gap:26px;font-weight:600;white-space:nowrap;overflow:hidden}
+#mock .tabs span{padding:12px 0;border-bottom:2px solid transparent}
+#mock .tabs span:first-child{border-color:currentColor}
+#mock .actionsBar{justify-content:space-between;font-size:12px;gap:6px}
+#mock .actionsBar span{display:grid;place-items:center;gap:5px;flex:1;padding:12px 0}
+#mock .line{padding:12px 0;font-weight:500}
+#mock .line time{margin-left:auto;color:#a6a7b0}
+#mock .line svg:last-child{width:15px;color:#a6a7b0}
+#mock.Discord{border-radius:16px;background:linear-gradient(170deg,color-mix(in srgb,var(--c) 44%,#111218),#16161c 93%);border:4px solid color-mix(in srgb,var(--c) 45%,#202127);font-family:'Inter Variable',sans-serif}
+#mock.Discord .floatbar{position:absolute;top:12px;right:12px;left:12px;display:flex}
+#mock .floatbar span{margin-left:auto;display:flex;gap:6px}
+#mock .floatbar svg{width:32px;height:32px;padding:7px;border-radius:50%;background:#10101594}
+#mock .inner{padding:0 16px 16px}
+#mock.Discord .face{margin:-42px 0 14px;width:80px}
+#mock.Discord .avatar{box-shadow:0 0 0 6px #27262e}
+#mock.Discord .face:after{content:'';position:absolute;bottom:-2px;right:-2px;background:#43a25a;border:5px solid #27262e;border-radius:50%;width:16px;height:16px}
+#mock.Discord small{margin:3px 0 8px}
+#mock .shared{color:#d1ced8;font-size:12px}
+#mock .sheet{margin:14px 0;background:#11111955;border-radius:12px;padding:14px}
+#mock .sheet h5{font-size:12px;font-weight:700;margin:16px 0 4px}
+#mock .write{display:flex;justify-content:space-between;padding:11px 12px;color:#b5b5c3;border:1px solid #ffffff30;border-radius:9px}
+#mock.Discord.phone{border:0;border-radius:22px;font-size:15px}
+#mock.Discord.phone .inner{padding:0 16px 22px}
+#mock.Discord.phone .face{width:92px;margin-top:-46px}
+#mock.Discord.phone .actionsBar{margin:18px 0}
+#mock.Discord.phone .actionsBar svg{background:#ffffff19;width:46px;height:46px;padding:12px;border-radius:50%}
+#mock.Discord.phone .actionsBar span{padding:0}
+#mock.Discord.phone .sheet{background:#14141bb0}
+#mock .sheet .line{padding:10px 0}
+#mock.Twitch{background:#0e0e10;color:#efeff1}
+#mock.Twitch .art{position:relative}
+#mock .offline{display:flex;align-items:center;justify-content:center;position:absolute;inset:0 0 auto;height:480px;pointer-events:none}
+#mock .offline>div:first-child{background:#18181b;padding:28px;width:280px;font-size:14px;box-shadow:0 6px 20px #0006}
+#mock .offline strong{display:block;font-size:23px;margin-bottom:12px}
+#mock .player{position:relative;width:624px;height:351px;background:linear-gradient(#11121877,#050508dd),var(--image) center/cover;box-shadow:0 4px 24px #0008}
+#mock .tag{position:absolute;left:14px;top:14px;background:#101014da;padding:4px 8px;font-size:12px;font-weight:700;border-radius:4px}
+#mock .playerbar{position:absolute;bottom:15px;left:16px;right:16px;display:flex;gap:16px}
+#mock .playerbar span{flex:1}
+#mock .channel{padding:22px 32px}
+#mock.Twitch .face{width:72px}
+#mock.Twitch .avatar{box-shadow:0 0 0 2px #0e0e10,0 0 0 4px var(--c)}
+#mock .identity{flex:1;min-width:0}
+#mock.Twitch h2{font-size:24px}
+#mock .muted{margin-top:4px;color:#c5c5ce}
+#mock .follow{background:#9147ff;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:7px;border-radius:5px;padding:7px 12px}
+#mock.Twitch .tabs{margin-top:14px;font-size:18px;border-bottom:1px solid #ffffff22}
+#mock.Twitch .tabs span:first-child{color:#bf94ff}
+#mock .about{background:#18181b;padding:22px;margin-top:22px;border-radius:6px}
+#mock .about strong{font-size:18px;display:block;margin-bottom:10px}
+#mock .overlay{position:absolute;z-index:1;top:16px;left:16px;right:16px;display:flex;justify-content:space-between;pointer-events:none}
+#mock .mobiletag{top:116px;left:auto;right:10px}
+#mock.Twitch.phone .channel{padding:0 16px 22px}
+#mock.Twitch.phone .face{width:74px;margin-top:-28px}
+#mock.Twitch.phone .identity{padding:10px 0}
+#mock.Twitch.phone h2{font-size:20px}
+#mock.Twitch.phone .follow{flex:1}
+#mock.Twitch.phone .tabs{font-size:13px;gap:16px}
+#mock.Steam{background:#141f2b;color:#eee;font:14px/1.45 Arial,sans-serif}
+#mock.Steam .art{position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent,#141f2b)}
+#mock .steamwrap{width:950px;margin:26px auto 0;background:linear-gradient(135deg,#1c303cdb,#0d141ee6);padding:24px}
+#mock .topsteam,#mock .steamname,#mock .columns,#mock .rank,#mock .badge,#mock .awards,#mock .badges{display:flex;gap:20px}
+#mock .steamname{align-items:center;gap:6px}
+#mock.Steam h2{font-weight:400;font-size:26px}
+#mock.Steam .face{width:166px}
+#mock.Steam .avatar{border-radius:0;outline:2px solid #5badd1}
+#mock .desc{flex:1;min-width:0}
+#mock .desc p{margin-top:26px;color:#c5c9cc}
+#mock .levelbox,#mock .stats{width:255px}
+#mock .rank{font-size:22px;gap:8px;align-items:center}
+#mock .rank span{border:2px solid #9b4545;border-radius:50%;font-size:16px;width:34px;line-height:30px;text-align:center}
+#mock .badge{background:#0005;margin-top:14px;padding:12px;align-items:center;gap:12px}
+#mock .badge svg{color:#bea774;width:46px;height:46px}
+#mock.Steam time{font-size:13px;color:#a6b0bd}
+#mock .steamwrap>.flex{justify-content:flex-end;margin:12px 0 18px}
+#mock .add{padding:6px 12px;background:#ffffff20;border-radius:2px}
+#mock .add svg{width:16px;margin-right:8px}
+#mock .stats,#mock .showcase{background:#0004;padding:16px}
+#mock .showcase{flex:1;align-self:flex-start;font-size:18px}
+#mock .stats>div{margin:0 0 12px}
+#mock .onlineNow{font-size:20px;color:#57cbff}
+#mock .awards{margin:20px 0;justify-content:space-between;gap:4px}
+#mock .awards svg,#mock .badges svg{width:64px;height:64px;padding:12px;background:linear-gradient(135deg,#af773b,#48280f);color:#ffe7a4}
+#mock .badges svg{width:38px;height:38px;padding:5px;border-radius:50%}
+#mock .awards svg:nth-child(even),#mock .badges svg:nth-child(even){filter:hue-rotate(190deg)}
+#mock.Steam.phone>.flex{background:#171d25;padding:14px;font-size:19px;letter-spacing:2px}
+#mock.Steam.phone>.flex svg:nth-child(2){margin-left:auto;width:30px;height:30px}
+#mock.Steam.phone>.flex svg:last-child{margin-left:auto}
+#mock.Steam.phone .steamwrap{margin:0;width:100%;padding:16px;background:#121e2bb8}
+#mock.Steam.phone .topsteam{flex-wrap:wrap;gap:14px}
+#mock.Steam.phone .face{width:94px}
+#mock.Steam.phone .levelbox{display:flex;align-items:center;width:100%;justify-content:space-between}
+#mock.Steam.phone .badge{margin:0;padding:6px;font-size:12px}
+#mock.Steam.phone .badge svg{width:28px;height:28px}
+#mock.Steam.phone .columns{display:block}
+#mock.Steam.phone .stats{width:100%;margin-bottom:14px}
+#mock.Steam.phone .awards svg{width:44px;height:44px;padding:8px}
+
+#mock.Steam .steamwrap{pointer-events:none}
+#mock.Steam .face{pointer-events:auto}
+#mock .art,#mock .avatar{user-select:none}
+#mockArea{min-width:0}
