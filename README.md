@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/L1sovskyy/profile-studio/releases/latest/download/Profile-Studio-0.4.6-windows-x64.exe"><img src="docs/download.svg" width="318" alt="Скачать Profile Studio для Windows x64 (.exe)"></a>
+  <a href="https://github.com/L1sovskyy/profile-studio/releases/latest/download/Profile-Studio-windows-x64.exe"><img src="docs/download.svg" width="318" alt="Скачать Profile Studio для Windows x64 (.exe)"></a>
   <br>
   <sub>Без установки · Интерфейс на русском · Проекты хранятся на компьютере</sub>
 </p>
@@ -42,9 +42,9 @@
 
 ## Первый запуск
 
-[Скачай .exe для Windows x64](https://github.com/L1sovskyy/profile-studio/releases/latest/download/Profile-Studio-0.4.6-windows-x64.exe) и запусти файл. Для работы нужен [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+[Скачай .exe для Windows x64](https://github.com/L1sovskyy/profile-studio/releases/latest/download/Profile-Studio-windows-x64.exe) и запусти файл. Для работы нужен [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 
-Сборка 0.4.6 без цифровой подписи. Windows может показать предупреждение. Контрольная сумма SHA-256 указана [на странице версии 0.4.6](https://github.com/L1sovskyy/profile-studio/releases/tag/v0.4.6).
+Если у сборки нет цифровой подписи, Windows может показать предупреждение. Проверить SHA-256 файла можно на [странице последнего выпуска](https://github.com/L1sovskyy/profile-studio/releases/latest).
 
 ## Сборка для Windows x64
 
