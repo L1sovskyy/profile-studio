@@ -1,0 +1,18 @@
+name: Publish Profile Studio 0.4.6
+on:
+  push:
+    branches: [publish-v0.4.6]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          echo "46b316f99345366a87ec59d69e22599ed3b6e00dc8495ebd0d3d1ca1027e3dde  Profile-Studio-0.4.6-windows-x64.exe" | sha256sum -c -
+          gh release create v0.4.6 Profile-Studio-0.4.6-windows-x64.exe --verify-tag --title "Profile Studio 0.4.6" --notes-file release-046.md --latest
+        env:
+          GH_TOKEN: ${{ github.token }}
